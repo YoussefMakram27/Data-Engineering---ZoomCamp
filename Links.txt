@@ -1,0 +1,7 @@
+Course Management: https://courses.datatalks.club/de-zoomcamp-2026/
+
+Docs:
+https://datatalks.club/docs/courses/data-engineering-zoomcamp/
+
+GitHub:
+https://github.com/DataTalksClub/data-engineering-zoomcamp
